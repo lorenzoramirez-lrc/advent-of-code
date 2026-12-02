@@ -2,7 +2,6 @@
 Day 1: Dusty Shed
 Created a map and sorted the key:value pairs by number of appereance-> Obtained the first and last ID's
 */
-
 package main
 
 import (
