@@ -27,7 +27,7 @@ type Pair struct{
 
 func main(){
 
-	path := "data/day01.in"
+	path := "day01.in"
 
 	file, err := os.ReadFile(string(path))
 	check(err)
