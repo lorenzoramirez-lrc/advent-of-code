@@ -113,7 +113,7 @@ func main(){
 
 	info = make(map[string]*Coords)
 
-	path := "day07.in"
+	path := "input.txt" 
 
 	file, err := os.Open(path)
 	check(err)

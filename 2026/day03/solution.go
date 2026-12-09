@@ -62,7 +62,7 @@ var n, m int
 
 func main(){
 
-	path := "day03.in"
+	path := "input.txt"
 
 	file, err := os.Open(path)
 	check(err)

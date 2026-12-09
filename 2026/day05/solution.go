@@ -89,7 +89,7 @@ func search(i, result int){
 
 func main(){
 
-	path := "day05.in"
+	path := "input.txt" 
 
 	file, err := os.Open(path)
 	check(err)

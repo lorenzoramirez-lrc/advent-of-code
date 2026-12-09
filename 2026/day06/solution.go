@@ -99,7 +99,7 @@ func main(){
 
 	adj = make(map[int][]int)
 
-	path := "day06.in"
+	path := "input.txt" 
 
 	file, err := os.Open(path)
 	check(err)

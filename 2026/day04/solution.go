@@ -89,7 +89,7 @@ func process(st string)int{
 
 func main(){
 
-	path := "day04.in"
+	path := "input.txt" 
 
 	file, err := os.Open(path)
 	check(err)

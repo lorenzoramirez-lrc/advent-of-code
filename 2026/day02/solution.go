@@ -56,7 +56,7 @@ func distance(instructions string)int{
 
 func main(){
 
-	path := "day02.in"
+	path := "input.txt" 
 
 	file, err := os.Open(path)
 	check(err)
